@@ -1,0 +1,8 @@
+{
+  "name": "AirChat",
+  "description": "Aplicativo de comunicação offline via redes mesh Bluetooth, Wi-Fi Direct e P2P com chats resilientes e chamadas de vídeo.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

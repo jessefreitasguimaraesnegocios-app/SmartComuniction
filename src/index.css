@@ -1,0 +1,168 @@
+@import "tailwindcss";
+
+/* Night Mode CSS rules for maximum high-contrast visibility */
+.night-mode {
+  --night-bg: #030712; /* Pure charcoal dark */
+  --night-card: #0f172a; /* Slate 900 */
+  --night-border: #1e293b; /* Slate 800 */
+  --night-text-primary: #f8fafc; /* Slate 50 */
+  --night-text-secondary: #94a3b8; /* Slate 400 */
+}
+
+/* Base night mode backgrounds */
+.night-mode .bg-\[\#faf9fe\],
+.night-mode .bg-\[\#efeae2\]\/40 {
+  background-color: var(--night-bg) !important;
+}
+
+/* Background overlay inside ChatView (remove dot grid overlay or make it higher contrast) */
+.night-mode .bg-\[\#efeae2\] {
+  background-image: radial-gradient(#1e293b 0.7px, transparent 0.7px) !important;
+  background-color: var(--night-bg) !important;
+}
+
+/* Cards & Sections */
+.night-mode .bg-white,
+.night-mode .bg-white\/40,
+.night-mode section.bg-white\/40,
+.night-mode .bg-white\/80,
+.night-mode .bg-white\/95 {
+  background-color: var(--night-card) !important;
+  border-color: var(--night-border) !important;
+  backdrop-filter: blur(12px) !important;
+}
+
+/* Headers background & border styling in night mode */
+.night-mode header,
+.night-mode header.bg-white\/80 {
+  background-color: #0b1329 !important;
+  border-bottom: 1.5px solid var(--night-border) !important;
+}
+.night-mode header .text-\[\#0058bc\],
+.night-mode header h1.text-\[\#0058bc\] {
+  color: #38bdf8 !important; /* light sky blue */
+}
+
+/* Material icons & general icons colors */
+.night-mode .text-\[\#0058bc\],
+.night-mode .text-[#0058bc] {
+  color: #38bdf8 !important;
+}
+
+/* High contrast text elements */
+.night-mode .text-\[\#1a1b1f\],
+.night-mode .text-gray-900,
+.night-mode .text-gray-800,
+.night-mode .text-gray-750,
+.night-mode .text-gray-700,
+.night-mode input {
+  color: var(--night-text-primary) !important;
+}
+
+.night-mode h2,
+.night-mode h3,
+.night-mode h4,
+.night-mode p,
+.night-mode span:not(.font-bold) {
+  color: var(--night-text-primary) !important;
+}
+
+/* Sub-headings, meta, counters */
+.night-mode .text-gray-500,
+.night-mode .text-gray-400,
+.night-mode .text-\[\#414755\] {
+  color: var(--night-text-secondary) !important;
+}
+
+/* Navigation bottom bar */
+.night-mode nav,
+.night-mode nav.bg-white\/85 {
+  background-color: #0c111e !important;
+  border-top: 1.5px solid var(--night-border) !important;
+}
+.night-mode nav button.text-gray-400 {
+  color: #475569 !important;
+}
+.night-mode nav button.text-\[\#0058bc\] {
+  color: #38bdf8 !important;
+}
+
+/* Search bar, Input text boxes & form fields */
+.night-mode input,
+.night-mode .bg-gray-100,
+.night-mode .bg-gray-50 {
+  background-color: #0f172a !important;
+  border: 1px solid var(--night-border) !important;
+  color: #ffffff !important;
+}
+
+/* Chat view bubbles overrides */
+/* Sender bubble isMe (bg-[#d9fdd3]) -> highly legible emerald dark green */
+.night-mode .bg-\[\#d9fdd3\],
+.night-mode .bg-[#d9fdd3] {
+  background-color: #115e59 !important; /* teal 800 */
+  border-color: #134e4a !important; /* teal 900 */
+  color: #f0fdf4 !important;
+}
+/* Recipient bubble them (bg-white) -> dark graphite */
+.night-mode .bg-white.border-gray-150 {
+  background-color: #1e293b !important;
+  border-color: #334155 !important;
+  color: #f8fafc !important;
+}
+
+/* Overlay footer composition input bar */
+.night-mode footer,
+.night-mode footer.bg-\[\#efeae2\],
+.night-mode footer.bg-[#efeae2] {
+  background-color: #030712 !important;
+  border-top: 1px solid var(--night-border) !important;
+}
+.night-mode footer input {
+  background-color: #1e293b !important;
+  border-color: #334155 !important;
+}
+
+/* Network Active device / info overlay badge */
+.night-mode .bg-\[\#6ffb85\]\/20 {
+  background-color: rgba(16, 185, 129, 0.15) !important;
+  border-color: rgba(16, 185, 129, 0.4) !important;
+  color: #34d399 !important;
+}
+
+/* Connection Active mesh badges */
+.night-mode .bg-emerald-50,
+.night-mode .bg-blue-50 {
+  background-color: #1e293b !important;
+  border-color: #334155 !important;
+  color: #38bdf8 !important;
+}
+
+/* List divides */
+.night-mode .divide-gray-100 > :not([hidden]) ~ :not([hidden]) {
+  border-color: var(--night-border) !important;
+}
+
+.night-mode .hover\:bg-gray-50:hover,
+.night-mode .hover\:bg-gray-100:hover {
+  background-color: #0f172a !important;
+}
+
+.night-mode .bg-gray-150 {
+  background-color: #1e293b !important;
+}
+.night-mode .border-gray-150 {
+  border-color: var(--night-border) !important;
+}
+.night-mode .border-gray-200 {
+  border-color: var(--night-border) !important;
+}
+.night-mode .text-emerald-500,
+.night-mode .text-emerald-800 {
+  color: #34d399 !important;
+}
+.night-mode .text-[#0058bc],
+.night-mode .text-[#006e28] {
+  color: #38bdf8 !important;
+}
+
